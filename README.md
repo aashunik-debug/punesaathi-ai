@@ -1,4 +1,4 @@
-# punesaathi-ai
+
 # PuneSaathi AI — Multilingual, Multimodal Public Transit Co-Pilot for Pune
 
 **Event:** Build with Gemini: Pune Metro Edition (Pre DevFest Pune 2026)  
